@@ -12,11 +12,11 @@ initializeApp({databaseURL:"https://radarfit-25e17-default-rtdb.firebaseio.com"}
 const OWNER_UID="M8VZmCpDslf5lJiziK5fHAsXnFg1";
 const CLIENT_ID="293370";
 const SECRET=defineSecret("STRAVA_CLIENT_SECRET");
-const ORIGIN="https://reklubomir-creator.github.io";
+const ALLOWED_ORIGINS=["https://fit.lubarek.cz","https://reklubomir-creator.github.io"];
 const CALLBACK="https://europe-west1-radarfit-25e17.cloudfunctions.net/stravaCallback";
 const STATE_PATH="integrations/strava/oauthState";
 const TOKEN_PATH="integrations/strava/owner";
-const options={region:"europe-west1",cors:[ORIGIN],maxInstances:2,memory:"256MiB"};
+const options={region:"europe-west1",cors:ALLOWED_ORIGINS,maxInstances:2,memory:"256MiB"};
 
 async function owner(req,res){
   const header=req.headers.authorization||"";
