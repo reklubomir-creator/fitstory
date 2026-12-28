@@ -781,7 +781,14 @@ if(!config||!config.apiKey||!config.databaseURL||!config.projectId){
     btn('cloudSignOut').onclick=()=>signOut(auth);
     btn('cloudUpload').onclick=upload;
     btn('cloudDownload').onclick=download;
+    let initialAnalyticsAuth=true;
     onAuthStateChanged(auth,async u=>{
+      // Analytics runs only on a fresh, confirmed public visit. If this visitor
+      // becomes the owner, restart before any private content is rendered.
+      const publicInitialVisit=initialAnalyticsAuth&&!u;
+      initialAnalyticsAuth=false;
+      if(u?.uid===OWNER_UID&&window.radarPublicAnalyticsStarted){window.location.reload();return}
+      if(u)window.radarPublicAnalyticsEligible=false;
       ++stravaTestRequest;
       ++stravaConnectRequest;
       ++stravaSyncRequest;
@@ -800,7 +807,7 @@ if(!config||!config.apiKey||!config.databaseURL||!config.projectId){
       if(unsubscribe){unsubscribe();unsubscribe=null}
       user=u;active=false;ready=false;baseData=null;pending=false;blocked=false;sessionUid=Date.now().toString();clearTimeout(writeTimer);
       login.hidden=!!u;logged.hidden=!u;
-      if(!u){window.radarAdminSetOwner?.(false);setStatus('Veřejný přehled je dostupný bez přihlášení. Pro úpravy se přihlas.');return}
+      if(!u){window.radarAdminSetOwner?.(false);setStatus('Veřejný přehled je dostupný bez přihlášení. Pro úpravy se přihlas.');if(publicInitialVisit){window.radarPublicAnalyticsEligible=true;window.radarStartPublicAnalytics?.()}return}
       if(u.uid!==OWNER_UID){window.radarAdminSetOwner?.(false);setStatus('Tento účet nemá oprávnění spravovat RADAR.');await signOut(auth);return}
       window.radarAdminSetOwner?.(true);
       stravaTestButton.disabled=false;
