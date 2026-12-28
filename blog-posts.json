@@ -16,18 +16,96 @@
     "photos": []
   },
   {
+    "date": "2026-11-13",
+    "title": "GTA V versus GTA VI",
+    "platforms": [
+      "Instagram"
+    ],
+    "paragraphs": [
+      "Tak jsem našel před nějakou dobou ještě svoji hmotnost z roku 2013.",
+      "Jsem si myslel, že tak hluboko už záznamy nenajdu.",
+      "No a když to porovnám po těch 13 letech, tak se u mě vlastně moc nezměnilo, akorát jsem zhubnul 300 gramů. 😀 😀"
+    ],
+    "photos": [
+      {
+        "src": "blog-images/2026-11-13-gta.jpg",
+        "alt": "Grafická nadsázka: GTA V a váha 124,5 kg, GTA VI a váha 124,2 kg."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "title": "Krevní výsledky po dalších třech měsících",
+    "platforms": [
+      "Instagram"
+    ],
+    "paragraphs": [
+      "Tak jsem si po dalších 3 měsících skočil na testy a ono se to zase zlepšilo! Mám radost. Lehce vyšší je kyselina močová, která způsobuje dnu, ale to se s mojí stravou nemůžu moc divit. Tento týden ještě skočím na inbody a pak uvidíme rozdíl po 3 měsících ve stavbě těla. 😊 Celkově mám radost a jedeme dál.",
+      "Kdyby vás zajímaly podrobnosti, tak mrkněte na fit.lubarek.cz kde najdete víc krevních výsledků, postup váhy a třeba i co cvičím."
+    ],
+    "photos": [
+      {
+        "src": "blog-images/2026-11-24-krev.jpg",
+        "alt": "Krevní výsledky: srovnání 1. června, 25. srpna a 19. listopadu 2026."
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "title": "Půl roku a 46 kilo dole!",
     "paragraphs": [
       "Na konci května jsem vážil 170 kg. Dnes, o půl roku později, mám 123,9 kg.",
-      "Změnil jsem stravování, pravidelně cvičím a výrazně se zlepšily i výsledky krevních testů.",
       "Dnes mám za sebou také nové měření InBody. Za poslední tři měsíce jsem shodil 15,3 kg, z toho 12,6 kg tuku, a zachoval si 96,6 % kosterního svalstva.",
-      "Do cílových 99 kg mi zbývá ještě 24,9 kg. Takže jedeme dál!",
+      "Do ?cílových? 99 kg mi zbývá ještě 24,9 kg. Takže jedeme dál! 46 kg za mnou, život přede mnou! 💙",
       "Vývoj mojí hmotnosti, tréninky, jídelníček, krevní výsledky a nově i aktuální výsledky InBody můžete sledovat na mém webu:",
       "https://fit.lubarek.cz",
-      "#RadarHubeňour #Hubnutí #MojeCesta"
+      "Foto: Jenůfka"
     ],
-    "photos": []
+    "photos": [
+      {
+        "src": "blog-images/2026-11-27-pulrok.jpg",
+        "alt": "Radar v modré mikině se žlutými hvězdami."
+      }
+    ],
+    "platforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "První vysokosacharidový víkend po půlroce",
+    "platforms": [
+      "Instagram"
+    ],
+    "paragraphs": [
+      "Minulý víkend jsme s chlapci, co se známe ze skautu už od dětství byli na tradiční Besídce. Po půlroce na keto/low carb to byl první vysokosacharidový víkend. Kalorické tabulky jsem hodil za hlavu, nízkosacharidová jídla téměř taky. Počítal jsem s tím, že přiberu. Ale když se člověk ve stravě a dietě vzdělává, tak už tak nějak ví, že to co nabere není tuk, ale jen voda a glykogen. No, v pondělí po akci ukázala váha o cca 3 kg víc než před víkendem. Od pondělka jsem najel zase na keto/LC a dneska ráno jsem na o 100g menší váze, než před besídkou. Takže u mě dobrý a jede se dál. 😉"
+    ],
+    "photos": [
+      {
+        "src": "blog-images/2026-12-05-besidka.jpg",
+        "alt": "Radar s kamarády ze skautu na tradiční Besídce."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Musíme si promluvit! 🥶",
+    "platforms": [
+      "Instagram"
+    ],
+    "paragraphs": [
+      "To je furt samá podpora, ať hubnu, jak je to super, jak mi to jde… Ale že by mě někdo varoval, že mi bude ZIMA?!",
+      "Loni bych vylezl ven v mikině a kraťasech, bez čepice a rukavic, a byl bych úplně cajk.",
+      "Letos? Zateplené kalhoty, mikina, bunda, nákrčník, čepice a rukavice, nebo minimálně ruce v kapsách!",
+      "Člověk se zbavuje tukových zásob a pak musí investovat do tepelné izolace. 😂",
+      "Ano, i tohle jsou stinné stránky hubnutí, o kterých se nemluví!"
+    ],
+    "photos": [
+      {
+        "src": "blog-images/2026-12-06-zima.jpg",
+        "alt": "Radar v zimní bundě, zateplených kalhotách a čepici."
+      }
+    ]
   },
   {
     "date": "2026-12-27",
