@@ -3,7 +3,7 @@
 'use strict';
 const publicHashes=new Set(['','#overview','#weight','#data','#strava','#body','#labs','#blog']);
 function startPublicAnalytics(){
-  if(window.radarPublicAnalyticsStarted||window.radarPublicAnalyticsEligible!==true)return;
+  if(window.radarWeightImportVisit||window.radarPublicAnalyticsStarted||window.radarPublicAnalyticsEligible!==true)return;
   if(!document.body.classList.contains('guest')||document.body.classList.contains('auth-pending'))return;
   if(location.hostname!=='fit.lubarek.cz'||!['/','/index.html'].includes(location.pathname)||!publicHashes.has(location.hash))return;
   if(navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1')return;
