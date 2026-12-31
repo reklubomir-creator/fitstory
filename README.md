@@ -8,3 +8,6 @@ Beacon se spustí nejvýše jednou po potvrzeném anonymním přístupu k veřej
 
 ## Přenos váhy z Radar 2027 (v0.4.43)
 Odkaz `#weight-import?date=YYYY-MM-DD&kg=...` připraví datum a hodnotu v existujícím formuláři vlastníka. Nepřihlášený návštěvník musí použít stávající přihlášení. Bez ručního uložení a potvrzení se nic nezapíše. Platí stávající potvrzení při nahrazení záznamu stejného dne, záloha a třícestné sloučení do Firebase i aktualizace veřejného přehledu. Přenosové stránky se neměří analytikou; hash je z URL po přečtení odstraněn. Ověření: `node weight-import.test.cjs`.
+
+## Dobrovolná podpora (v0.4.44)
+Nenápadné srdíčko v záhlaví odkazuje na společnou stránku podpory projektu. Otevře novou kartu bez předávání adresy původní stránky, neprovádí platbu ani nemění data nebo přihlášení. Platební údaje nejsou součástí tohoto webu; zobrazí se až na záměrně otevřené stránce.
