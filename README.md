@@ -11,3 +11,6 @@ Odkaz `#weight-import?date=YYYY-MM-DD&kg=...` připraví datum a hodnotu v exist
 
 ## Dobrovolná podpora (v0.4.44)
 Nenápadné srdíčko v záhlaví odkazuje na společnou stránku podpory projektu. Otevře novou kartu bez předávání adresy původní stránky, neprovádí platbu ani nemění data nebo přihlášení. Platební údaje nejsou součástí tohoto webu; zobrazí se až na záměrně otevřené stránce.
+
+## Podpora přímo v aplikaci (v0.4.45)
+Kliknutí na srdíčko otevře QR platbu v místním dialogu, nikoli novou kartu. Veřejná platební data se načítají z centrálního JSON až po kliknutí, bez přihlašovacích údajů a referreru. Zdrojový skript je lokální; pokud není dostupný, původní odkaz poskytne bezpečnou záložní cestu. Stav aplikace zůstává zachován.
